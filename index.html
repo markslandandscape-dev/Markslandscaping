@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marks Landscaping — Reliable Lawn Care</title>
+  <meta name="description" content="Marks Landscaping: mowing, edging, trimming, hedge care, mulching, seasonal cleanups, and more. Free estimates. Call (619) 227-4425.">
+  <style>
+    :root{
+      --green:#2e7d32;
+      --dark:#12421d;
+      --light:#f0f7f2;
+      --accent:#ffeb3b;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#233;line-height:1.55;background:#fff}
+    a{color:var(--green);text-decoration:none}
+    .site-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);border-bottom:1px solid #e6eee8;backdrop-filter:saturate(150%) blur(6px)}
+    .container{width:min(1100px,92%);margin:0 auto}
+    .header-inner{display:flex;align-items:center;gap:14px;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--dark)}
+    .brand svg{width:36px;height:36px}
+    .brand-name{letter-spacing:.3px;text-transform:uppercase}
+    .nav{margin-left:auto;display:flex;gap:16px}
+    .nav a{color:var(--green);font-weight:650}
+    .cta{margin-left:8px;padding:8px 14px;border-radius:999px;border:2px solid var(--green);color:var(--green);font-weight:800}
+    .hero{background:url('https://images.unsplash.com/photo-1593357849849-fc6b9a82aafd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;position:relative}
+    .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.2))}
+    .hero-inner{position:relative;color:#fff;padding:84px 0 72px;text-align:center}
+    .hero h1{font-size:clamp(2rem,3.8vw+1rem,3.2rem);margin:0 0 8px}
+    .hero p{margin:0 0 16px;font-size:1.1rem}
+    .buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:800}
+    .btn.primary{background:var(--green);color:#fff}
+    .btn.outline{border:2px solid var(--accent);color:#fff}
+    section{padding:56px 0}
+    h2{text-align:center;color:var(--green);font-size:2rem;margin:0 0 14px}
+    .tagline{text-align:center;color:#456;margin-top:-6px;margin-bottom:20px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+    .card{background:#fff;border:1px solid #e6eee8;border-radius:12px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+    .card img{width:100%;height:170px;object-fit:cover}
+    .card h3{margin:10px 12px;color:var(--dark)}
+    .card ul{margin:0 16px 16px 28px}
+    .about-inner{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+    .panel{background:var(--dark);color:#e9fff3;padding:16px;border-radius:12px}
+    .ticks{list-style:none;padding-left:0;margin:10px 0 0}
+    .ticks li{padding-left:22px;position:relative;margin:8px 0}
+    .ticks li::before{content:'✓';position:absolute;left:0;top:0;color:var(--green);font-weight:900}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:16px}
+    .gallery-grid img{width:100%;height:200px;object-fit:cover;border-radius:8px}
+    .contact-inner{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}
+    .contact-form{display:grid;gap:12px;margin:12px 0}
+    .contact-form label{display:grid;gap:6px;font-weight:700}
+    .contact-form input,.contact-form textarea{padding:10px;border-radius:8px;border:1px solid #cfe9d9;font:inherit}
+    .contact-card{border:1px solid #e6eee8;border-radius:12px;padding:16px}
+    .note{text-align:center;color:#567;margin-top:6px}
+    .site-footer{background:var(--dark);color:#dff5e7}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .footer-cta{color:#dff5e7;font-weight:800}
+    @media (max-width:900px){.about-inner,.contact-inner{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <!-- Inline SVG Logo -->
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2a915c"/>
+              <stop offset="1" stop-color="#1e7d32"/>
+            </linearGradient>
+          </defs>
+          <rect width="120" height="120" rx="16" fill="url(#g)"/>
+          <g fill="#fff" transform="translate(12,18)">
+            <circle cx="70" cy="24" r="18"/>
+            <path d="M0,72 C18,54 34,54 52,60 C70,66 88,60 96,52 L96,84 L0,84 Z" />
+            <rect x="26" y="44" width="4" height="14" rx="2"/>
+            <rect x="68" y="42" width="4" height="16" rx="2"/>
+          </g>
+        </svg>
+        <span class="brand-name">Marks Landscaping</span>
+      </a>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cta" href="tel:+16192274425">Call Now</a>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <h1>Reliable Lawn Care & Landscaping</h1>
+      <p>Fast, friendly, and local. Free estimates, same-day availability when we can.</p>
+      <div class="buttons">
+        <a class="btn primary" href="tel:+16192274425">Call (619) 227-4425</a>
+        <a class="btn outline" href="#contact">Get a Free Estimate</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 id="services">Services</h2>
+      <p class="tagline">Clear, fair pricing • One-time or recurring • Route discounts for neighbors</p>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1562887008-64b5d6a98c09?auto=format&fit=crop&w=900&q=80" alt="Freshly cut lawn">
+          <h3>Lawn Care Basics</h3>
+          <ul>
+            <li>Mowing</li>
+            <li>Edging & Trimming</li>
+            <li>Blowing & Cleanup</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1599599810768-8f70a5f87c81?auto=format&fit=crop&w=900&q=80" alt="Hedge trimming">
+          <h3>Yard Maintenance</h3>
+          <ul>
+            <li>Mulching</li>
+            <li>Hedge/Bush Trimming</li>
+            <li>Weed Prevention & Pulling</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4a9d?auto=format&fit=crop&w=900&q=80" alt="Mulching flower beds">
+          <h3>Planting & Mulch</h3>
+          <ul>
+            <li>Planting Flowers/Shrubs</li>
+            <li>Mulch Refresh</li>
+            <li>Bed Edging</li>
+          </ul>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="Leaf cleanup">
+          <h3>Seasonal Cleanups</h3>
+          <ul>
+            <li>Spring & Fall Cleanup</li>
+            <li>Leaf Removal</li>
+            <li>Debris Hauling</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div>
+        <h2>About Marks Landscaping</h2>
+        <p>We’re a small, local crew focused on quality and clear communication. We show up on time, clean up after every job, and price fairly. Ask about route discounts for neighbors.</p>
+        <ul class="ticks">
+          <li>Free, no-pressure estimates</li>
+          <li>Simple flat-rate pricing for common jobs</li>
+          <li>Text updates and photo confirmations</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Service Area</h3>
+        <p>Your neighborhood and nearby communities. Add specifics here.</p>
+        <h3>Hours</h3>
+        <p>Mon–Sat 8am–6pm</p>
+        <h3>Contact</h3>
+        <p><strong>Phone:</strong> <a href="tel:+16192274425">(619) 227-4425</a><br>
+           <strong>Email:</strong> <a href="mailto:Markslandandscape@gmail.com">Markslandandscape@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2>Our Work</h2>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1560184897-ae75f4184934?auto=format&fit=crop&w=900&q=80" alt="Before and after lawn care">
+        <img src="https://images.unsplash.com/photo-1625841172025-6e19794b2074?auto=format&fit=crop&w=900&q=80" alt="Mulching flower beds">
+        <img src="https://images.unsplash.com/photo-1589935447965-1f994c9d048a?auto=format&fit=crop&w=900&q=80" alt="Shrub trimming">
+        <img src="https://images.unsplash.com/photo-1597262975002-c5c3b14bbd62?auto=format&fit=crop&w=900&q=80" alt="Seasonal cleanup">
+      </div>
+      <p class="note">Photos are representative stock images; replace with your own work when ready.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div>
+        <h2>Get a Free Estimate</h2>
+        <p>Call or text <a href="tel:+16192274425">(619) 227-4425</a> or use the form:</p>
+        <form action="mailto:Markslandandscape@gmail.com" method="post" enctype="text/plain" class="contact-form">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Address/Area<input type="text" name="area"></label>
+          <label>Phone<input type="tel" name="phone"></label>
+          <label>Service Needed<textarea name="message" rows="4" placeholder="E.g., mow & edge front/back this week"></textarea></label>
+          <button type="submit" class="btn primary">Send</button>
+        </form>
+      </div>
+      <div class="contact-card">
+        <h3>Quick Contact</h3>
+        <p><strong>Phone:</strong> <a href="tel:+16192274425">(619) 227-4425</a></p>
+        <p><strong>Email:</strong> <a href="mailto:Markslandandscape@gmail.com">Markslandandscape@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Marks Landscaping</span>
+      <a href="tel:+16192274425" class="footer-cta">Call (619) 227-4425</a>
+    </div>
+  </footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
